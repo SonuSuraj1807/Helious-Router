@@ -87,6 +87,16 @@ Helious-Router/
 
 ---
 
+## 📊 Repository Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SonuSuraj1807&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sonu's GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonuSuraj1807&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+</p>
+
+---
+
 <div align="center">
 Built with ❤️ by <a href="https://github.com/SonuSuraj1807">Sonu Suraj</a>
 </div>
