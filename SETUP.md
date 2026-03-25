@@ -86,18 +86,23 @@ cd ..
 ```
 
 ### 3. Environment Configuration
-Create a file named `.env` in the `backend/` folder. You can do this by right-clicking in the folder -> New -> Text Document, then rename it to `.env` (make sure it doesn't end in `.txt`).
+Run the following commands to create and configure the `.env` file:
 
-Add your API keys to the `.env` file:
-```env
-GEMINI_API_KEY=your_gemini_key
-OPENAI_API_KEY=your_openai_key
-GROQ_API_KEY=your_groq_key
-PORT=5001
+```powershell
+# Create the .env file
+New-Item -Path "backend\.env" -ItemType File
+
+# Add the required variables (Replace with your actual keys)
+Add-Content -Path "backend\.env" -Value "GEMINI_API_KEY=your_gemini_key"
+Add-Content -Path "backend\.env" -Value "OPENAI_API_KEY=your_openai_key"
+Add-Content -Path "backend\.env" -Value "GROQ_API_KEY=your_groq_key"
+Add-Content -Path "backend\.env" -Value "PORT=5001"
 ```
 
+*Alternatively, you can open `backend\.env` in Notepad and paste the keys manually.*
+
 ### 4. Run the Project
-Open two command prompt windows:
+Open two separate command prompt or PowerShell windows:
 
 **Window 1 (Backend):**
 ```powershell
