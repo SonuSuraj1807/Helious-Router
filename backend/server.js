@@ -160,7 +160,7 @@ app.post('/api/reset', (req, res) => {
 // Provider Functions
 async function callGemini(prompt) {
     const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-    const modelsToTry = ["gemini-2.0-flash", "gemini-1.5-flash", "gemini-pro"];
+    const modelsToTry = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "gemini-pro"];
     let lastErr = null;
 
     for (const modelName of modelsToTry) {

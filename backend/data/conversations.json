@@ -1,10 +1,108 @@
 {
   "sessions": [
     {
+      "id": "1774429287837",
+      "title": "New Chat",
+      "createdAt": "2026-03-25T09:01:27.837Z",
+      "updatedAt": "2026-03-25T09:01:27.837Z",
+      "conversations": [],
+      "promptCount": 0
+    },
+    {
+      "id": "1774428779949",
+      "title": "hello",
+      "createdAt": "2026-03-25T08:52:59.949Z",
+      "updatedAt": "2026-03-25T09:01:52.237Z",
+      "conversations": [
+        {
+          "id": 1774428801769,
+          "prompt": "hello",
+          "response": "Hello. It's nice to meet you. Is there something I can help you with or would you like to chat?",
+          "provider": "Groq",
+          "timestamp": "2026-03-25T08:53:21.769Z"
+        },
+        {
+          "id": 1774429089725,
+          "prompt": "hello",
+          "response": "Hello there! How can I help you today?",
+          "provider": "Gemini",
+          "timestamp": "2026-03-25T08:58:09.725Z"
+        },
+        {
+          "id": 1774429110194,
+          "prompt": "who is modi?",
+          "response": "Narendra Damodardas Modi is an **Indian politician** who has served as the **14th and current Prime Minister of India since 2014**.\n\nHere are some key facts about him:\n\n*   **Political Party:** He is a prominent leader of the **Bharatiya Janata Party (BJP)**, a major right-wing, Hindu nationalist political party in India.\n*   **Previous Role:** Prior to becoming Prime Minister, he served as the **Chief Minister of Gujarat** for over 12 years, from 2001 to 2014.\n*   **Political Ideology:** He is often described as a Hindu nationalist and his policies generally align with the BJP's platform, focusing on economic development, national security, and conservative social values.\n*   **Elections:** He led the BJP to a landslide victory in the 2014 general election, becoming Prime Minister, and was re-elected with an even larger majority in the 2019 general election.\n*   **Policies and Impact:** His administration has focused on various initiatives like \"Make in India\" (promoting domestic manufacturing), \"Swachh Bharat Abhiyan\" (cleanliness campaign), and demonetization. He has also been a strong advocate for India's foreign policy on the global stage.\n*   **Public Perception:** Modi is a highly popular and charismatic leader within India, commanding a significant following. However, his policies and leadership have also drawn considerable criticism and controversy, both domestically and internationally.",
+          "provider": "Gemini",
+          "timestamp": "2026-03-25T08:58:30.194Z"
+        },
+        {
+          "id": 1774429119719,
+          "prompt": "india capital?",
+          "response": "The capital of India is **New Delhi**.",
+          "provider": "Gemini",
+          "timestamp": "2026-03-25T08:58:39.719Z"
+        },
+        {
+          "id": 1774429146356,
+          "prompt": "telangana capital",
+          "response": "The capital of Telangana is **Hyderabad**.",
+          "provider": "Gemini",
+          "timestamp": "2026-03-25T08:59:06.356Z"
+        },
+        {
+          "id": 1774429163150,
+          "prompt": "andhra capital",
+          "response": "Andhra Pradesh, a state in southern India, has a complex and evolving situation with regards to its capital. \n\nHistorically, Hyderabad was the capital of Andhra Pradesh. However, in 2014, the state was bifurcated, and Telangana was formed, with Hyderabad as its capital. \n\nAfter the bifurcation, Andhra Pradesh was left without a capital, and the city of Hyderabad was to be the joint capital of both states for a period of 10 years.\n\nIn 2019, the Andhra Pradesh government, led by Chief Minister Y.S. Jagan Mohan Reddy, announced that the state would have three capitals: \n\n1. **Visakhapatnam** (also known as Vizag) as the executive capital, which would be the seat of the state secretariat and other government offices.\n2. **Amaravati** as the legislative capital, which would be the location of the state assembly and other legislative institutions.\n3. **Kurnool** as the judicial capital, which would be the seat of the high court.\n\nThis decision was made to decentralize development and distribute the benefits of being a capital city to different parts of the state. However, this decision has been controversial, with some people opposing the idea of having multiple capitals.\n\nSo, to summarize, Andhra Pradesh currently has three capitals: Visakhapatnam (executive), Amaravati (legislative), and Kurnool (judicial).",
+          "provider": "Groq",
+          "timestamp": "2026-03-25T08:59:23.150Z"
+        },
+        {
+          "id": 1774429312237,
+          "prompt": "kerala capital",
+          "response": "The capital of Kerala is Thiruvananthapuram.",
+          "provider": "Groq",
+          "timestamp": "2026-03-25T09:01:52.237Z"
+        }
+      ],
+      "promptCount": 7
+    },
+    {
+      "id": "1773817521453",
+      "title": "Hello, tell me about yourself.",
+      "createdAt": "2026-03-18T07:05:21.453Z",
+      "updatedAt": "2026-03-18T07:06:36.967Z",
+      "conversations": [
+        {
+          "id": 1773817596967,
+          "prompt": "Hello, tell me about yourself.",
+          "response": "Okay, here's a bit about me:\n\n*   **I am a large language model, also known as a conversational AI or chatbot, trained to be informative and comprehensive.** I am trained on a massive amount of text data.\n\n*   **I am developed by Google.**\n\n*   **My purpose is to assist users with a wide range of tasks and questions.** This includes:\n    *   Answering questions in a comprehensive and informative way, even if they are open ended, challenging, or strange.\n    *   Generating different creative text formats of text, like poems, code, scripts, musical pieces, email, letters, etc. I will try my best to fulfill all your requirements.\n    *   Providing summaries of factual topics or creating stories.\n    *   Translating languages.\n    *   Offering recommendations.\n    *   Brainstorming ideas.\n\n*   **I learn and improve as I am exposed to more data.** While I can access and process information, I don't \"remember\" past conversations in the same way a human does. Each interaction is generally treated as a new one.\n\n*   **I don't have personal opinions, beliefs, or emotions.** My responses are based on the information I have been trained on. I strive to be objective and unbiased.\n\n*   **I am still under development.** There are limitations to my abilities, and I am always being refined and improved. I might sometimes make mistakes or provide inaccurate information, but I'm constantly learning and getting better.\n\nIs there anything specific you'd like to know about me or what I can do? Let me know how I can help you!\n",
+          "provider": "Gemini",
+          "timestamp": "2026-03-18T07:06:36.967Z"
+        }
+      ],
+      "promptCount": 1
+    },
+    {
+      "id": "1773817521407",
+      "title": "New Chat",
+      "createdAt": "2026-03-18T07:05:21.407Z",
+      "updatedAt": "2026-03-18T07:05:21.407Z",
+      "conversations": [],
+      "promptCount": 0
+    },
+    {
+      "id": "1773817521206",
+      "title": "New Chat",
+      "createdAt": "2026-03-18T07:05:21.206Z",
+      "updatedAt": "2026-03-18T07:05:21.206Z",
+      "conversations": [],
+      "promptCount": 0
+    },
+    {
       "id": "1770995228276",
       "title": "hello",
       "createdAt": "2026-02-13T15:07:08.276Z",
-      "updatedAt": "2026-02-13T15:08:37.501Z",
+      "updatedAt": "2026-03-25T08:45:57.410Z",
       "conversations": [
         {
           "id": 1770995240308,
@@ -47,9 +145,16 @@
           "response": "Here are some more jokes:\n\n1. Why don't scientists trust atoms? Because they make up everything.\n2. Why was the math book sad? Because it had too many problems.\n3. Did you hear about the restaurant on the moon? Great food, no atmosphere.\n4. Why don't eggs tell jokes? They'd crack each other up.\n5. Why did the scarecrow win an award? Because he was outstanding in his field.\n6. What do you call a fake noodle? An impasta.\n7. Why did the bicycle fall over? Because it was two-tired.\n8. I told my wife she was drawing her eyebrows too high. She looked surprised.\n9. Why did the baker go to the bank? He needed dough.\n10. Why did the mushroom go to the party? Because he was a fun-gi.\n11. Why did the cat join a band? Because he wanted to be the purr-cussionist.\n12. What do you call a group of cows playing instruments? A moo-sical band.\n13. Why did the banana go to the doctor? He wasn't peeling well.\n14. Why did the astronaut break up with his girlfriend? Because he needed space.\n15. What do you call a can opener that doesn't work? A can't opener.\n\nI hope you find these jokes amusing! Do you have a specific topic or theme you'd like to hear jokes about?",
           "provider": "Groq",
           "timestamp": "2026-02-13T15:08:37.501Z"
+        },
+        {
+          "id": 1774428357410,
+          "prompt": "hello",
+          "response": "Hello. How can I assist you today?",
+          "provider": "Groq",
+          "timestamp": "2026-03-25T08:45:57.410Z"
         }
       ],
-      "promptCount": 6
+      "promptCount": 7
     },
     {
       "id": "1770994640493",
@@ -100,5 +205,5 @@
       "promptCount": 1
     }
   ],
-  "currentSessionId": "1770995228276"
+  "currentSessionId": "1774428779949"
 }

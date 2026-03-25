@@ -13,7 +13,7 @@
 
 **Helious Router** is a high-performance, aesthetic AI routing layer that bridges the gap between different LLM providers. Seamlessly switch between Gemini, OpenAI, and Groq while maintaining a consistent and beautiful user experience. 
 
-[Explore Features](#-key-features) • [Tech Stack](#-tech-stack) • [Quick Start](#-quick-start) • [Structure](#-project-structure)
+[Explore Features](#-key-features) • [Tech Stack](#-tech-stack) • [Technical Setup Guide](SETUP.md) • [Structure](#-project-structure)
 
 </div>
 
